@@ -8,6 +8,13 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## [0.5.0](https://github.com/GoogleCloudPlatform/terraform-google-secure-web-proxy/compare/v0.4.7...v0.5.0) (2026-12-03)
+
+
+### Features
+
+* **deps:** Update Terraform Google Provider to v8 ([#64](https://github.com/GoogleCloudPlatform/terraform-google-secure-web-proxy/issues/64)) ([26833cb](https://github.com/GoogleCloudPlatform/terraform-google-secure-web-proxy/commit/26833cb6aa9db2d4a3ce06751710104263b9fe81))
+
 ## [0.4.7](https://github.com/GoogleCloudPlatform/terraform-google-secure-web-proxy/compare/v0.4.6...v0.4.7) (2026-10-08)
 
 

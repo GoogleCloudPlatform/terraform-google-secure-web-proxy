@@ -32,6 +32,6 @@ terraform {
   }
 
   provider_meta "google" {
-    module_name = "blueprints/terraform/terraform-google-secure-web-proxy/v0.4.7"
+    module_name = "blueprints/terraform/terraform-google-secure-web-proxy/v0.5.0"
   }
 }
